@@ -1,3 +1,6 @@
+# Based on code from: https://github.com/ekawecki/Monge--Ampere by Ellya Kawecki
+
+
 # NVFEM-OT Environment Setup
 
 This project requires a Python environment with FEniCSx and related packages. Follow the instructions below to set it up.
