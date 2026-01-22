@@ -44,6 +44,20 @@ class NVFEM_OT:
     def __init__(self, mesh, inits, u_ex, grad_u_ex, hess_u_ex,
                     distfunc=unitcircledist, f=None, deg=1,
                     max_it=10, tol=1e-14, penalty=1):
+        
+        '''
+        mesh:                mesh
+        inits:               initialization for the Newton algorithm given as lambda functions
+        u_ex:                true solution if known to compute errors
+        grad_u_ex:           true solution if known to compute errors
+        hess_u_ex:           true solution if known to compute errors
+        distfunc:            distance function for the boundary term
+        f:                   rhs
+        deg:                 degree of FE
+        max_it:              max iteratations Newton
+        tol:                 tolerance Newton
+        penalty:             multiplication factor for the boundary term (0 --> 1, 1 --> 1/h, 2 --> h)
+        '''
 
         self.mesh = mesh
         self.xx = ufl.SpatialCoordinate(self.mesh)

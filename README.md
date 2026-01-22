@@ -1,5 +1,5 @@
 # Based on code from: https://github.com/ekawecki/Monge--Ampere by Ellya Kawecki
-
+Author: Anna Peruso
 
 # NVFEM-OT Environment Setup
 

@@ -54,6 +54,8 @@ def create_unit_circle_mesh(comm, rank, radius=1.0, lc=0.1, mesh_order=1):
 
 
 
+## distance functions 
+
 def unitcircledist(u, v):
     return u**2 + v**2 - 1.0
 
